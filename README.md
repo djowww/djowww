@@ -1,28 +1,28 @@
-# Olá, eu sou o Djow 👋
+## Hi, I'm Djow 👋
 
-Desenvolvo aplicações independentes.
+I make independent games and apps, mostly classic RPGs and multiplayer worlds.
 
-## Projetos em destaque
+<a href="https://github.com/djowww/antigas-7.4-classic-rpg"><img src="https://tibia74.tech/readme/tibia74-banner.png" alt="Antigas - 7.4 classic rpg" width="49%"></a>
+<a href="https://github.com/djowww/ragnarok-old-times-idle"><img src="https://raw.githubusercontent.com/djowww/ragnarok-old-times-idle/main/docs/assets/banner.svg" alt="RagIDLE" width="49%"></a>
+
+### 🏰 [Antigas - 7.4 classic rpg](https://github.com/djowww/antigas-7.4-classic-rpg)
+
+An open-source Tibia 7.4 server with systems of its own: task board, daily rewards, Trophy Hall, item rarity, a borderless client and a map editor. C++ and Lua.
+
+[Play at tibia74.tech](https://tibia74.tech) · [Try it locally](https://github.com/djowww/antigas-7.4-classic-rpg/releases/latest) · [Discord](https://discord.gg/CVneyh53mZ)
 
 ### ⚔️ [RagIDLE](https://github.com/djowww/ragnarok-old-times-idle)
-RPG idle de navegador inspirado no Ragnarok clássico. Escolha uma área de caça, prepare suas habilidades e acompanhe a evolução do personagem.
 
-[Conhecer o projeto](https://github.com/djowww/ragnarok-old-times-idle) · [Downloads e versão atual](https://github.com/djowww/ragnarok-old-times-idle/releases/latest)
+A browser idle RPG inspired by classic Ragnarok Online. Pick a hunting ground, prepare your skills and follow your character's progress.
 
-### 🏰 [Tibia 7.4 — A classic RPG version](https://github.com/djowww/tibia-7.4-a-classic-rpg-version)
-Servidor MMORPG independente inspirado em Tibia 7.4, com sistemas próprios e um ambiente local para experimentar e desenvolver.
+[Windows downloads](https://github.com/djowww/ragnarok-old-times-idle/releases/latest)
 
-[Conhecer o projeto](https://github.com/djowww/tibia-7.4-a-classic-rpg-version) · [Testar localmente](https://github.com/djowww/tibia-7.4-a-classic-rpg-version/releases/tag/local-test-v1) · [Site do projeto](https://tibia74.tech/)
+### ⚽ Fifa GO
 
-### ⚽ [Fifa GO](https://github.com/djowww/fifabet-arena)
-Aplicação para organizar partidas entre amigos no EA SPORTS FC, com arena, convites, chat e acompanhamento de resultados.
+An app to organize EA SPORTS FC matches with friends: arena, invites, chat and results.
 
-[Conhecer o projeto](https://github.com/djowww/fifabet-arena) · [Acessar o aplicativo](https://betfifa.com.br/)
+[Open the app](https://betfifa.com.br/)
 
-## Tecnologias
+**Tech:** C++ · Lua · TypeScript · JavaScript · React · Node.js · Docker
 
-JavaScript e TypeScript · C++ · Lua · React · Node.js · Docker
-
-Cada projeto tem seu próprio estágio de desenvolvimento, requisitos e condições de uso. Consulte seu README para conhecer os detalhes.
-
-📬 Contato: rmzsup@gmail.com
+📬 rmzsup@gmail.com
